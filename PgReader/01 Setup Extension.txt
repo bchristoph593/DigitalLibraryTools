@@ -1,0 +1,10 @@
+
++ Author: B. Christoph;
+
++ Email: bchristoph593@gmail.com
+
++ Setup: Add Extension:
+  - Installing
+    - In Firefox, open the 'about:debugging' page, click 'This Firefox', then 'Load Temporary Add-on', 
+	   and select the '.zip'-file that was downloaded.
+	- The extension now installs and remains installed until you restart Firefox.

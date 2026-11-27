@@ -1,0 +1,22 @@
+
++ Author: B. Christoph;
+
++ Email: bchristoph593@gmail.com
+
++ 'Benutzbarkeit.'; 'Usability Features.':
+  - Wird ein WebTextDocument im WebBrowser geladen,
+    sodann kann die pgReader-Extension genutzt werden.
+  
+  - Wird die Extension angeklickt,
+	sodann wird die TextSummary selektiert. ('Seitenränder vom Paragraph.')
+  
+  - Weiter wird ein sog. 'Focus Input Button' am Ende der Summary beigefügt
+    und der Fokus auf diesen Button gesetzt.
+  
+  - Wird nun die 'Leertaste' gedrückt, wird die Summary deselektiert,
+    der erste Paragraph selektiert, sowie der Fokus auf
+	den beigefügten 'Focus Input Button' gesetzt.
+  
+  - Somit können nun die einzelnen Paragraphen vom WebTextDocument
+    nacheinander mit der 'Leertaste' iteriert werden.
+  
